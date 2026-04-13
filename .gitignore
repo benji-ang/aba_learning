@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Model weights
+snli_logic/savedmodel/
+
+# Training logs
+snli_logic/log_*.txt
+
+# Raw SICK data (redundant - splits already in corrected_SICK/ and uncorrected_SICK/)
+snli_logic/data/SICK/SICK.txt
+snli_logic/data/SICK/SICK.zip
+snli_logic/data/SICK/readme.txt
